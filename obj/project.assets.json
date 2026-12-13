@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\bence\\source\\repos\\Aknakereső\\Aknakereső.csproj",
+      "projectUniqueName": "C:\\Users\\bence\\OneDrive\\Asztali gép\\IKT Projects\\Aknakereső\\Aknakereső.csproj",
       "projectName": "Aknakereső",
-      "projectPath": "C:\\Users\\bence\\source\\repos\\Aknakereső\\Aknakereső.csproj",
+      "projectPath": "C:\\Users\\bence\\OneDrive\\Asztali gép\\IKT Projects\\Aknakereső\\Aknakereső.csproj",
       "packagesPath": "C:\\Users\\bence\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\bence\\source\\repos\\Aknakereső\\obj\\",
+      "outputPath": "C:\\Users\\bence\\OneDrive\\Asztali gép\\IKT Projects\\Aknakereső\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

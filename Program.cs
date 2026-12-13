@@ -32,5 +32,22 @@ class Aknakereső
             if (aknakSzama < 1) Console.WriteLine("Legalább 1 aknának lennie kell!");
             else if (aknakSzama > maxAknak) Console.WriteLine($"Maximum {maxAknak} akna helyezhető el!");
         } while (aknakSzama < 1 || aknakSzama > maxAknak);
+
+
+        int[,] terkep = new int[sorokSzama, oszlopokSzama];
+        Random veletlen = new Random();
+
+        int lerakott = 0;
+        while (lerakott < aknakSzama)
+        {
+            int randomSor = veletlen.Next(sorokSzama);
+            int randomOszlop = veletlen.Next(oszlopokSzama);
+
+            if (terkep[randomSor, randomOszlop] == 0)
+            {
+                terkep[randomSor, randomOszlop] = 1;
+                lerakott++;
+            }
+        }
     }
 }

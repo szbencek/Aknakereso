@@ -13,3 +13,19 @@ C:\Users\bence\source\repos\Aknakereső\obj\Debug\net10.0\Aknakereső.pdb
 C:\Users\bence\source\repos\Aknakereső\obj\Debug\net10.0\Aknakereső.genruntimeconfig.cache
 C:\Users\bence\source\repos\Aknakereső\obj\Debug\net10.0\ref\Aknakereső.dll
 C:\Users\bence\source\repos\Aknakereső\obj\Debug\net10.0\Aknakereső.csproj.Up2Date
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\bin\Debug\net10.0\Aknakereső.exe
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\bin\Debug\net10.0\Aknakereső.deps.json
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\bin\Debug\net10.0\Aknakereső.runtimeconfig.json
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\bin\Debug\net10.0\Aknakereső.dll
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\bin\Debug\net10.0\Aknakereső.pdb
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.AssemblyInfoInputs.cache
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.AssemblyInfo.cs
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.csproj.CoreCompileInputs.cache
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.sourcelink.json
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.dll
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\refint\Aknakereső.dll
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.pdb
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.genruntimeconfig.cache
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\ref\Aknakereső.dll
+C:\Users\bence\OneDrive\Asztali gép\IKT Projects\Aknakereső\obj\Debug\net10.0\Aknakereső.csproj.Up2Date
