@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aknakereső")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+346262413657abfe09dacc01e3dcd923c13d6e57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84ef6b4878f80f9f159e044a8534a4ecd7265a75")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aknakereső")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aknakereső")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
