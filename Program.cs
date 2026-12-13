@@ -86,51 +86,114 @@ class Aknakereső
                 Console.WriteLine("Kilépett a játékból.");
                 return;
             }
+
+            lovesek++;
+            muszer = "";
+
+            int x = lovesOszlop - 1;
+            int y = lovesSor - 1;
+
+            if (terkep[y, x] == 1)
+            {
+                terkep[y, x] = 2;
+                semlegesitett++;
+                megmaradt--;
+                uzenet = "Találat! Az akna semlegesítve.";
+
+                if (megmaradt == 0)
+                {
+                    vege = true;
+                    uzenet = "Találat! Az akna semlegesítve. Gratulálok, nyertél!";
+                }
+            }
+            else if (terkep[y, x] == 2) uzenet = "Ezt az aknát már eltaláltad!";
+            else
+            {
+                if (terkep[y, x] == 0) terkep[y, x] = 3;
+                uzenet = "Üres mező.";
+
+                // 8 irány vizsgálata legfeljebb 3 lépésre
+                int[] dx = { 0, 1, 1, 1, 0, -1, -1, -1 };
+                int[] dy = { -1, -1, 0, 1, 1, 1, 0, -1 };
+                string[] iranynevek = { "Északra", "Északkeletre", "Keletre", "Délkeletre", "Délre", "Délnyugatra", "Nyugatra", "Északnyugatra" };
+
+                bool talaltValamit = false;
+
+                for (int i = 0; i < 8; i++)
+                {
+                    string talaltTavolsagok = "";
+                    for (int tav = 1; tav <= 3; tav++)
+                    {
+                        int celX = x + dx[i] * tav;
+                        int celY = y + dy[i] * tav;
+
+                        if (celX >= 0 && celX < oszlopokSzama && celY >= 0 && celY < sorokSzama)
+                        {
+                            if (terkep[celY, celX] == 1)
+                            {
+                                talaltValamit = true;
+                                if (talaltTavolsagok == "") talaltTavolsagok = tav.ToString();
+                                else talaltTavolsagok = talaltTavolsagok + " és " + tav;
+                            }
+                        }
+                    }
+
+                    if (talaltTavolsagok != "") muszer = muszer + iranynevek[i] + ": " + talaltTavolsagok + " mezőre.\n";
+                }
+
+                if (!talaltValamit) muszer = "A vizsgált mezőkön nincs akna.\n";
+            }
         }
 
-        static int KoordinataBekeres(string szoveg, int maxErtek, int[,] terkep, int sorok, int oszlopok)
-        {
-            while (true)
-            {
-                Console.Write(szoveg);
-                string valasz = Console.ReadLine().ToLower();
+        Console.Clear();
+        double vegsoHatekonysag = 100.0 * semlegesitett / lovesek;
+        Console.WriteLine("Akna Semlegesítés");
+        Console.WriteLine("Lövések: " + lovesek + " | Megmaradt aknák: " + megmaradt + " | Hatékonyság: " + vegsoHatekonysag.ToString("0.##") + "%");
+        Console.WriteLine(uzenet);
+    }
 
-                if (valasz == "exit")
+    static int KoordinataBekeres(string szoveg, int maxErtek, int[,] terkep, int sorok, int oszlopok)
+    {
+        while (true)
+        {
+            Console.Write(szoveg);
+            string valasz = Console.ReadLine().ToLower();
+
+            if (valasz == "exit")
+            {
+                return -1; // Kilépést jelenti
+            }
+            else if (valasz == "map")
+            {
+                Console.Write("  ");
+                for (int o = 1; o <= oszlopok; o++)
                 {
-                    return -1; // Kilépést jelenti
+                    Console.Write(o + " ");
                 }
-                else if (valasz == "map")
+                Console.WriteLine();
+
+                for (int s = 0; s < sorok; s++)
                 {
-                    Console.Write("  ");
-                    for (int o = 1; o <= oszlopok; o++)
+                    Console.Write((s + 1) + " ");
+                    for (int o = 0; o < oszlopok; o++)
                     {
-                        Console.Write(o + " ");
+                        if (terkep[s, o] == 2)
+                            Console.Write("X ");
+                        else if (terkep[s, o] == 3)
+                            Console.Write("o ");
+                        else
+                            Console.Write(". ");
                     }
                     Console.WriteLine();
-
-                    for (int s = 0; s < sorok; s++)
-                    {
-                        Console.Write((s + 1) + " ");
-                        for (int o = 0; o < oszlopok; o++)
-                        {
-                            if (terkep[s, o] == 2)
-                                Console.Write("X ");
-                            else if (terkep[s, o] == 3)
-                                Console.Write("o ");
-                            else
-                                Console.Write(". ");
-                        }
-                        Console.WriteLine();
-                    }
-                    Console.WriteLine(". érintetlen   o mellélövés   X találat");
                 }
-                else
+                Console.WriteLine(". érintetlen   o mellélövés   X találat");
+            }
+            else
+            {
+                int szam = int.Parse(valasz);
+                if (szam >= 1 && szam <= maxErtek)
                 {
-                    int szam = int.Parse(valasz);
-                    if (szam >= 1 && szam <= maxErtek)
-                    {
-                        return szam;
-                    }
+                    return szam;
                 }
             }
         }
